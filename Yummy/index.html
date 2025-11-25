@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delish Meals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Side Navigation -->
+  <nav id="sideNav" class="side-nav">
+    <button id="closeNav" class="close-btn">✖</button>
+    <ul class="nav-links">
+      <li data-view="search">Search</li>
+      <li data-view="categories">Categories</li>
+      <li data-view="region">Region</li>
+      <li data-view="ingredients">Ingredients</li>
+      <li data-view="contact">Sign Up</li>
+    </ul>
+    <div id="navContent" class="nav-content"></div>
+  </nav>
+  <button id="openNav" class="nav-toggle">☰ Menu</button>
+
+
+  <div class="quick-search">
+    <input id="quickSearchInput" placeholder="Quick search by name..." />
+    <button id="reloadMeals">Reload</button>
+  </div>
+
+  <!-- Meals Grid -->
+  <div id="mealsContainer" class="grid"></div>
+
+  <!-- Meal Detail -->
+  <div id="mealDetail" class="detail hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
